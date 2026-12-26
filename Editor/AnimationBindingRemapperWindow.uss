@@ -1,0 +1,14 @@
+.object-row {
+    flex-direction: row;
+    align-items: center;
+}
+.object-row > ObjectField {
+    flex-grow: 1;
+}
+.clear-button {
+    width: 24px;
+    flex-shrink: 0;
+}
+.apply-button {
+    margin-top: 8px;
+}

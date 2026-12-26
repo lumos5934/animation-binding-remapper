@@ -1,0 +1,11 @@
+{
+  "name": "com.llib.animationbindingremapper",
+  "version": "1.0.0",
+  "displayName": "Animation Binding Remapper",
+  "description": "애니메이션 클립에 지정되어 있는 오브젝트를 다른 오브젝트로 변경합니다.",
+  "unity": "2022.0",
+  "author": {
+    "name": "LUMOS",
+    "email": "lumos5934@gmail.com"
+  }
+}

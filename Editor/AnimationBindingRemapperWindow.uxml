@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.llib.animationbindingremapper/Editor/AnimationBindingRemapperWindow.uss?fileID=7433441132597879392&amp;guid=3100aae6099badb4d9f96198b8a46619&amp;type=3#AnimationBindingRemapperWindow"/>
+    <uie:ObjectField label="Animation Clip" name="InputField_AnimationClip"/>
+    <ui:VisualElement class="object-row">
+        <uie:ObjectField label="Old Object" name="InputField_OldObject"/>
+        <ui:Button text="X" name="ClearOld" class="clear-button"/>
+    </ui:VisualElement>
+    <ui:VisualElement class="object-row">
+        <uie:ObjectField label="New Object" name="InputField_NewObject"/>
+        <ui:Button text="X" name="ClearNew" class="clear-button"/>
+    </ui:VisualElement>
+    <ui:Button text="Apply" name="Apply" class="apply-button"/>
+</ui:UXML>
