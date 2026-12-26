@@ -123,30 +123,32 @@ namespace LLib.Animation
 
         private static string GetPath(Transform target)
         {
-            return AnimationUtility.CalculateTransformPath(
-                target, target.root);
+            return AnimationUtility.CalculateTransformPath(target, target.root);
         }
 
-        private static bool IsSameOrChildPath(
-            string path, string rootPath)
+        private static bool IsSameOrChildPath(string path, string rootPath)
         {
             if (string.IsNullOrEmpty(rootPath))
                 return true;
 
-            return path == rootPath ||
-                   path.StartsWith(rootPath + "/");
+            return path == rootPath || path.StartsWith(rootPath + "/");
         }
 
-        private static string ReplacePath(
-            string path, string oldPath, string newPath)
+        private static string ReplacePath(string path, string oldPath, string newPath)
         {
-            if (string.IsNullOrEmpty(oldPath))
-                return newPath + path;
+            string childPath = path.Substring(oldPath.Length).TrimStart('/');
 
-            if (path == oldPath)
+            if (string.IsNullOrEmpty(childPath))
+            {
                 return newPath;
+            }
 
-            return newPath + path.Substring(oldPath.Length);
+            if (string.IsNullOrEmpty(newPath))
+            {
+                return childPath;
+            }
+
+            return newPath + "/" + childPath;
         }
     }
 }
