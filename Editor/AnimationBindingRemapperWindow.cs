@@ -54,7 +54,6 @@ namespace LLib.Animation
 
             clipField.objectType = typeof(AnimationClip);
             clipField.allowSceneObjects = false;
-            clipField.SetEnabled(false);
             oldObjectField.objectType = typeof(GameObject);
             newObjectField.objectType = typeof(GameObject);
             oldObjectField.allowSceneObjects = true;

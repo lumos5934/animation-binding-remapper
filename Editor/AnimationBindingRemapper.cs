@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace LLib.Animation
 {
-    public static class AnimationBindingRemapper
+    internal static class AnimationBindingRemapper
     {
         public static void Apply(AnimationClip clip, GameObject oldObject, GameObject newObject)
         {
